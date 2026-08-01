@@ -1,0 +1,8 @@
+*.pem
+*.key
+
+# IDE
+.idea/
+
+# AI tutor instructions — not part of the submission
+CLAUDE.md
